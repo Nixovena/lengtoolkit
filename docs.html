@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docs - LengToolkit</title>
+    <link rel="icon" type="image/png" href="Assets/leng.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <img src="Assets/leng.png" alt="LENG Logo">
+                LengToolkit
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Overview</a></li>
+                <li><a href="tools.html">Tools</a></li>
+                <li><a href="docs.html" class="active">Docs</a></li>
+                <li><a href="releases.html">Releases</a></li>
+                <li><a href="download.html">Download</a></li>
+            </ul>
+        </nav>
+
+        <h1 class="page-title">Technical Documentation</h1>
+        <p class="subtitle">Guides and references for system recovery and analysis.</p>
+
+        <div style="margin-top: 40px;">
+            <section class="doc-section">
+                <h2>Writing the ISO</h2>
+                <p>LengToolkit is structured as a read-only live media. It is highly recommended to flash the ISO to a reliable USB 3.0 drive using specialized disk writing utilities.</p>
+                <div class="terminal">
+                    # Using dd on Linux/Unix systems<br>
+                    sudo dd if=lengtoolkit-amd64.iso of=/dev/sdX bs=4M status=progress
+                </div>
+                <ul class="bullet-list">
+                    <li>Alternatively, you can use Rufus or Balena Etcher.</li>
+                    <li>Ventoy is fully supported and recommended for multi-ISO toolkits.</li>
+                </ul>
+            </section>
+
+            <section class="doc-section">
+                <h2>Booting the Environment</h2>
+                <p>To access the recovery environment, restart the target machine and invoke the boot menu (usually F12, F11, Esc, or Del).</p>
+                <ul class="bullet-list">
+                    <li>Ensure Secure Boot is disabled if custom kernel modules are required for hardware access.</li>
+                    <li>Select the USB drive from the UEFI drop-down.</li>
+                    <li>The system will load entirely into RAM, leaving all host disks untouched until explicitly mounted.</li>
+                </ul>
+            </section>
+
+            <section class="doc-section">
+                <h2>Popular Forensics &amp; Rescue Resources</h2>
+                <p>If advanced analysis is required, please consult the integrated documentation or refer to these standard industry protocols:</p>
+                <ul class="bullet-list">
+                    <li>SleuthKit / Autopsy Documentation</li>
+                    <li>Arch Linux Data Recovery Wiki</li>
+                    <li>CGSecurity (TestDisk / PhotoRec) Knowledge Base</li>
+                </ul>
+            </section>
+
+            <section class="doc-section">
+                <h2>Tool List Reference</h2>
+                <p>For a complete breakdown of all included diagnostic, forensic, and recovery utilities, please refer to the <a href="tools.html">Tools Directory</a>.</p>
+            </section>
+        </div>
+
+        <footer class="footer">
+            Developed by <a href="https://nixovena.org" style="color: inherit; text-decoration: underline;">Nixovena Labs</a>.
+        </footer>
+    </div>
+
+</body>
+</html>

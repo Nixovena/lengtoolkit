@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Engineer Toolkit (LengToolkit) Live</title>
+    <link rel="icon" type="image/png" href="Assets/leng.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <img src="Assets/leng.png" alt="LENG Logo">
+                LengToolkit
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Overview</a></li>
+                <li><a href="tools.html">Tools</a></li>
+                <li><a href="docs.html">Docs</a></li>
+                <li><a href="releases.html">Releases</a></li>
+                <li><a href="download.html">Download</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="page-title">Linux Engineer Toolkit Live</h1>
+                <p class="subtitle">A specialized, recovery-oriented Linux distribution designed for system engineers and IT professionals. Operating exclusively in Live mode, it provides a robust environment to rescue failing systems, recover lost data, and manage disk infrastructures without the need for installation.</p>
+                
+                <div class="terminal">
+                    $ boot leng-toolkit<br>
+                    > initializing live rescue environment...<br>
+                    > mounting filesystems (read-only)...<br>
+                    > loading forensic toolset...<br>
+                    > system ready.
+                </div>
+                
+                <a href="https://sourceforge.net/projects/lengtoolkitlive/files/release/linux-engineer-toolkit-live-1.2-amd64.iso.iso/download" class="btn-download">Download Toolkit ISO</a>
+            </div>
+            <div class="hero-image">
+                <img src="Assets/leng-de.png" alt="LengToolkit Desktop Environment">
+            </div>
+        </section>
+
+        <h2>Key Features</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Live-Only Environment</h3>
+                <p>Runs entirely from RAM/USB to ensure the integrity of the host system. No installation required.</p>
+            </div>
+            <div class="card">
+                <h3>Engineer's Swiss Army Knife</h3>
+                <p>Pre-loaded with essential tools like TestDisk, PhotoRec, GParted, Binwalk, and password reset utilities.</p>
+            </div>
+            <div class="card">
+                <h3>System Agnostic</h3>
+                <p>Capable of repairing and accessing both Windows and Linux partitions safely.</p>
+            </div>
+            <div class="card">
+                <h3>Forensics & Repair</h3>
+                <p>Ideal for data recovery, partition management, exact byte-for-byte imaging, and hardware stress testing.</p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            Developed by <a href="https://nixovena.org" style="color: inherit; text-decoration: underline;">Nixovena Labs</a>.
+        </footer>
+    </div>
+
+</body>
+</html>
